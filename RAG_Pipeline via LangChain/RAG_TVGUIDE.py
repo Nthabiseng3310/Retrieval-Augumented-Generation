@@ -223,7 +223,8 @@ embeddings = HuggingFaceEmbeddings(
 # COMMAND ----------
 
 # DBTITLE 1,FAISS
-#FAISS will store the embeddings and help us search for similar programme information.
+#FAISS will store the embeddings and help us search for similar programme information.FAISS (Facebook AI Similarity Search) is a fast vector search library that finds the most relevant document chunks for a Retrieval-Augmented Generation (RAG) pipeline before an LLM generates an answer.
+
 
 #1,000 documents for testing
 test_chunks = text_splitter.split_documents(
